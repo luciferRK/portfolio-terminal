@@ -2,9 +2,13 @@
 
 :root {
     color: color.$white;
+    font-family: "JetBrainsMonoNLMedium";
     body {
         margin: 0;
         background-color: color.$background;
+        * {
+            box-sizing: border-box;
+        }
         #root {
             height: 100dvh;
             width: 100dvw;

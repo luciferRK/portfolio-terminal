@@ -1,0 +1,9 @@
+@use "../../assets/scss/_colors.scss" as color;
+
+.input {
+    display: flex;
+    gap: 0.8em;
+    input {
+        all: unset;
+    }
+}
