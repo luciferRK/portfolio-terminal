@@ -1,0 +1,7 @@
+@use "../../assets/scss/_colors.scss" as color;
+
+.identifier {
+    .username {
+        color: color.$terminal-highlight;
+    }
+}
