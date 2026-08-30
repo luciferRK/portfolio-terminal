@@ -1,0 +1,16 @@
+@use "./assets/scss/_colors.scss" as color;
+
+:root {
+    color: color.$white;
+    body {
+        margin: 0;
+        background-color: color.$background;
+        #root {
+            height: 100dvh;
+            width: 100dvw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+}
